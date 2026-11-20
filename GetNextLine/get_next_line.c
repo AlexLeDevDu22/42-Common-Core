@@ -6,7 +6,7 @@
 /*   By: agarin <agarin@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 14:54:39 by agarin            #+#    #+#             */
-/*   Updated: 2026/11/20 17:00:35 by agarin           ###   ########.fr       */
+/*   Updated: 2026/11/20 17:02:10 by agarin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -220,17 +220,17 @@ char *get_next_line(int fd)
 	return (split_rest(&rest));
 }
 
-#include <fcntl.h>
-int main()
-{
-	int fd  = open("test.txt", O_RDONLY);
-	char *line1 = get_next_line(fd);
-	printf(">>>  %s", line1);
-	char *line2 = get_next_line(fd);
-	printf(">>>  %s", line2);
-	if (line1)
-		free(line1);
-	if (line2)
-		free(line2);
-	return (0);
-}
+// #include <fcntl.h>
+// int main()
+// {
+// 	int fd  = open("test.txt", O_RDONLY);
+// 	char *line1 = get_next_line(fd);
+// 	printf(">>>  %s", line1);
+// 	char *line2 = get_next_line(fd);
+// 	printf(">>>  %s", line2);
+// 	if (line1)
+// 		free(line1);
+// 	if (line2)
+// 		free(line2);
+// 	return (0);
+// }
